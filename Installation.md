@@ -15,3 +15,5 @@ Install Ichno from Blender, then click **Make Plan**: the PDF opens on its own.
 The drawing is computed by a second Blender in the background, from a temporary copy of your file.
 Your scene is never modified and you can keep working while it runs.
 Save your .blend first: the default output folder `//plan/` sits next to it.
+
+![The drawing Ichno makes from a modular shelving unit in one click](images/first-drawing.png)

@@ -2,6 +2,8 @@
 
 Ichno counts the parts of the drawing and lists them above the title block, read from bottom to top (ISO 7573).
 
+![Bill of materials counted by base name: 6 uprights, 3 storage boxes, 20 shelves, 12 feet, 5 back panels](images/bom.png)
+
 - **Count by**:
   - **Base Name**: objects named `Shelf`, `Shelf.001`, `Shelf.002` count as 3 × Shelf;
   - **Collection**: one row per collection;

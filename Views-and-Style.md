@@ -2,6 +2,8 @@
 
 Pick the views and the drawing standard in **Views**; **Style** sets how the lines look.
 
+![Front, left, top and isometric views in first-angle projection, with dashed hidden lines](images/views.png)
+
 ## Views
 - **Front, Side, Top**: tick the orthographic views to draw.
 - **Isometric view** and its **Viewpoint**: Auto (front and the side shown by the side view), Front Left, Front Right, Back Left, Back Right, or **Viewport** (the angle of your current 3D view).

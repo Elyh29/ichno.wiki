@@ -5,6 +5,8 @@ The title block follows ISO 7200: fill in the fields you need, empty ones are le
 **Main fields**: Title, Project, **Drawing No.** (also the file name), Company, **Logo** (any image Blender reads: PNG, JPEG…), Author, Revision.
 The date, sheet number, scale, size and unit are filled in automatically.
 
+![Tolerance table, legend, bill of materials, revisions and title block of the shelving drawing](images/title-block.png)
+
 ## Approval and Manufacturing
 - **Checked** and **Approved**: who checked and approved the drawing.
 - **Material**: material and finish.
@@ -12,6 +14,8 @@ The date, sheet number, scale, size and unit are filled in automatically.
   - **ISO 2768**: choose the **Class** of lengths and angles (f fine, m medium, c coarse, v very coarse) and the **Geometrical** class of straightness, flatness, perpendicularity and symmetry (H, K, L or none). Tick **Envelope Requirement (E)** for parts that must fit together. The title block shows, for example, `ISO 2768-mK-(E)`.
   - **Table of Deviations**: a small table above the title block with the permitted deviations (± mm) of the class, only for the size ranges dimensioned on the sheet. The workshop reads the values without opening the standard.
   - **ISO 22081**, or **Custom** with your own text (e.g. `±0.5, ANGLES ±1°`).
+
+![Table of deviations for ISO 2768-m, showing only the size ranges dimensioned on the sheet](images/tolerance-table.png)
 
 ## Other blocks
 - **Revisions**: a table of revisions (Rev., Description, Date) above the title block; the latest revision letter goes in the title block.
