@@ -3,6 +3,7 @@
 - [[Installation]]
 - [[Panel]]
 - [[Views and style|Views-and-Style]]
+- [[Section views|Section-Views]]
 - [[Sheets]]
 - [[Title block|Title-Block]]
 - [[Dimensions]]
