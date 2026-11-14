@@ -10,6 +10,7 @@ The date, sheet number, scale, size and unit are filled in automatically.
 ## Approval and Manufacturing
 - **Checked** and **Approved**: who checked and approved the drawing.
 - **Material**: material and finish.
+- **Edges (ISO 13715)**: the general condition of the edges that are not dimensioned, e.g. `−0.3` (broken edges up to 0.3 mm), written in the title block like the general tolerances.
 - **General Tolerances**: the tolerance of every dimension without its own tolerance.
   - **ISO 2768**: choose the **Class** of lengths and angles (f fine, m medium, c coarse, v very coarse) and the **Geometrical** class of straightness, flatness, perpendicularity and symmetry (H, K, L or none). Tick **Envelope Requirement (E)** for parts that must fit together. The title block shows, for example, `ISO 2768-mK-(E)`.
   - **Table of Deviations**: a small table above the title block with the permitted deviations (± mm) of the class, only for the size ranges dimensioned on the sheet. The workshop reads the values without opening the standard.
